@@ -5,6 +5,7 @@ pygame.init()
 pygame.font.init()
 
 font = pygame.font.SysFont("monospace", 50)
+small_font = pygame.font.SysFont("monospace", 24)
 
 clock = pygame.time.Clock()
 
@@ -86,8 +87,8 @@ while running:
     screen.blit(score_text, (WIDTH // 2 - score_text.get_width() // 2, 20))
 
     if game_over:
-        win_surface = font.render(winner_text, True, (255, 255, 255))
-        restart_surface = font.render("Press SPACE to play again", True, (200, 200, 200))
+        win_surface = font.render(winner_text, True, (0, 0, 0))
+        restart_surface = small_font.render("Press SPACE to play again", True, (0, 0, 0))
 
         screen.blit(win_surface, (WIDTH // 2 - win_surface.get_width() // 2, HEIGHT // 2 - 40))
         screen.blit(restart_surface, (WIDTH // 2 - restart_surface.get_width() // 2, HEIGHT // 2 + 20))
