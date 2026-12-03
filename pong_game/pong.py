@@ -29,7 +29,7 @@ winner_text = ""
 
 MAX_SPEED = 14
 
-paddle_speed = 9
+paddle_speed = 11
 ball_dx = 5
 ball_dy = 5
 
