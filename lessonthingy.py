@@ -8,7 +8,7 @@ clock = pygame.time.Clock()
 
 big_code = [pygame.K_b, pygame.K_i, pygame.K_g]
 small_code = [pygame.K_t, pygame.K_i,pygame.K_n,pygame.K_y]
-fast_code = [pygame.K_o, pygame.K_o, pygame.K_o,pygame.K_o]
+fast_code = [pygame.K_o, pygame.K_b, pygame.K_c,pygame.K_v]
 key_history = []
 
 player_speed = 8
