@@ -21,3 +21,5 @@ move_sequence = [
     ("b1", "c3"),
     ("h4", "f2"),
 ]
+
+get_move_rating(move_sequence)
